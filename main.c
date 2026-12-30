@@ -2,13 +2,13 @@
 
 int main() {
 
-  int x,k;
-  for(int i=0;i <= 1000 && i >= -1000;i++)
-  {
-    
-    scanf("%d%d",&x,&k);
-    x = x + k;
-  }
-  printf("%d",x);
+int x;
+   x = x >= -1000 && x <= 1000;
+int k;
+    k = k <= 0 && k <= 1000;   
+int c;
+  scanf("%d%d",&x,&k);
+ c = x + k;
+printf("%d %d",x,c);
   return 0;
 }
