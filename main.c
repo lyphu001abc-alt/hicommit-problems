@@ -7,7 +7,7 @@ long int max3(int a, int b, int c)
   {
     max = b;
   }
-  else if(c > max)
+  if(c > max)
   {
     max = c;
   }
