@@ -1,7 +1,8 @@
 #include <stdio.h>
+  
 int max3(int a, int b, int c)
 {
-  int max;
+    int max;
     if(a > b)
     {
       max = a;
@@ -13,6 +14,7 @@ int max3(int a, int b, int c)
     else if( c > b)
     {
       max = c;
+    }
 }
 int main() {
   int a,b,c;
