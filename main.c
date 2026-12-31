@@ -1,8 +1,8 @@
 #include <stdio.h>
   
-int max3(int a, int b, int c)
+long int max3(int a, int b, int c)
 {
-    int max = a;
+  long int max = a;
   if(b > max)
   {
     max = b;
