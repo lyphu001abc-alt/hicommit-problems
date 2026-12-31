@@ -7,15 +7,15 @@ int digitSum(int n)
   {
     sum = sum + n / 10 + n % 10;
   }
-  else if(n > 0 && n <= 1000)
+  else if(n <= 1000)
     {
       sum = sum + n / 100 + n % 100;
     }
-  else if(n > 0 && n <= 10000)
+  else if(n <= 10000)
     {
       sum = sum + n / 1000 + n % 1000;
     }
-    else if(n > 0 && n <= 100000)
+    else if(n <= 100000)
     {
       sum = sum + n / 10000 + n % 10000;
     }
