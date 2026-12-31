@@ -10,9 +10,10 @@ int digitSum(int n)
   int chuc;
   int donvi;
 
-  tramngan = (n / 10000) % 10;
-  chucngan = (n / 1000) % 10;
-  ngan = (n / 100) % 10;
+  tramngan = (n / 100000) % 10;
+  chucngan = (n / 10000) % 10;
+  ngan = (n / 1000) % 10;
+  tram = (n / 100) % 10;
   chuc = (n / 10) % 10;
   donvi = n % 10;
 
