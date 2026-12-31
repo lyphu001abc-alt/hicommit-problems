@@ -3,24 +3,20 @@
 int digitSum(int n)
 {
   int sum = 0;
-  if(n > 0 && n <= 100)
-  {
-    sum = sum + n / 10 + n % 10;
-  }
-  else if(n <= 1000)
-    {
-      sum = sum + n / 100 + n % 100;
-    }
-  else if(n <= 10000)
-    {
-      sum = sum + n / 1000 + n % 1000;
-    }
-    else if(n <= 100000)
-    {
-      sum = sum + n / 10000 + n % 10000;
-    }
-  return sum;
-  
+  int tramngan;
+  int chucngan;
+  int ngan;
+  int tram;
+  int chuc;
+  int donvi;
+
+  tramngan = (n / 10000) % 10;
+  chucngan = (n / 1000) % 10;
+  ngan = (n / 100) % 10;
+  chuc = (n / 10) % 10;
+  donvi = n % 10;
+
+  sum = tramngan + chucngan + ngan + tram + chuc + donvi;
 }
 int main() {
   int a,b;
