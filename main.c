@@ -6,10 +6,15 @@ int isPrime(int x)
     {
       return 0;
     }
-  else
+  int i;
+  for(i = 2;i<=n;i++)
     {
-      return 1;
+      if(n%i==0)
+      {
+        return 0;
+      }
     }
+  return 1;
 }
 void printPrimes(int n) 
 {
