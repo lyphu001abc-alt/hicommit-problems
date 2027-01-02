@@ -3,7 +3,13 @@
 int isPrime(int x)
 {
     if(x <= 1)
+    {
       return 0;
+    }
+  else
+    {
+      return 1;
+    }
 }
 void printPrimes(int n) 
 {
@@ -20,9 +26,10 @@ void printPrimes(int n)
   
 int main() {
   int a;
+  printPrimes(n);
 
   scanf("%d",&a);
-  printf("%d",
+  printf("%d",printPrimes(a));
 
 
   
